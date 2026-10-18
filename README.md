@@ -1,14 +1,12 @@
-# MIS029 Chocolate Dashboard
+# Mis029 Chocolate Dashboard
 
-![MIS029 Chocolate Dashboard cover](assets/readme-cover.svg)
+![Mis029 Chocolate Dashboard cover](assets/readme-cover.svg)
 
-Interactive chocolate ratings dashboard.
+MIS029 Data Visualization Final Project - Chocolate Bar Ratings Analysis Dashboard
 
-## Project route
+`HTML`
 
-![Workflow diagram](assets/readme-diagram.svg)
-
-## Run it locally
+## Start here
 
 ```bash
 git clone https://github.com/mertefekurt/MIS029-Chocolate-Dashboard.git
@@ -16,13 +14,7 @@ cd MIS029-Chocolate-Dashboard
 MIS029-Chocolate-Dashboard
 ```
 
-## Notes from the build
-
-- Designed as a focused desktop lab repo.
-- Keeps setup short.
-- Prioritizes readable output over infrastructure.
-
-## Repository tour
+## Project map
 
 ```text
 docs/                              published artifact
@@ -31,3 +23,7 @@ _site.yml                          project file
 chocolate.csv                      project file
 MertEfeKurt_2307071061_Final.html  project file
 ```
+
+## Repository
+
+[Open the source on GitHub →](https://github.com/mertefekurt/MIS029-Chocolate-Dashboard)
